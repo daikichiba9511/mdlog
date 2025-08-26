@@ -5,3 +5,4 @@ CMakeCache*
 *.cmake
 *.mdlog
 *.cache
+compile_commands.json
