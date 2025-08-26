@@ -1,0 +1,8 @@
+CompileFlags:
+  Add: [
+    -std=c++23,
+    # -isystem, /opt/homebrew/opt/llvm/include/c++/v1
+  ]
+Diagnostics:
+  UnusedIncludes: false   # ついでにfalse positiveを黙らせる
+

@@ -1,0 +1,7 @@
+build
+logs
+CMakeFiles
+CMakeCache*
+*.cmake
+*.mdlog
+*.cache
